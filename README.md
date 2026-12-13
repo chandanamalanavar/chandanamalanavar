@@ -14,4 +14,4 @@ Final-year Computer Science student at KLE Technological University, Hubballi.
 Python, Java, JavaScript, C++, React, Node.js, MongoDB, PyTorch, Git
 
 ## Contact
-LinkedIn: [https://www.linkedin.com/in/chandanamalanavar/] | chandanacm6362@gmail.com
+LinkedIn: https://www.linkedin.com/in/chandanamalanavar/ | chandanacm6362@gmail.com
